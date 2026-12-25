@@ -115,7 +115,7 @@ When the app first reads the files, macOS may ask whether **Sheet Search** can a
 
 ## Later
 
-- **Install a new version:** run the new installer over the old one (Mac: drag the new app into Applications and choose Replace). The folder choice and the index are kept.
+- **Install a new version:** run the new installer over the old one (Mac: drag the new app into Applications and choose Replace). The folder choice is kept. When a version changes how files are read (0.2.0 does), the app re-reads all files once on its first launch, with the same progress screen as the first time.
 - **Something looks wrong or out of date:** **إعادة قراءة كل الملفات** (Re-read all files), at the bottom right, rebuilds the index from scratch.
 - **Where the index lives** (safe to delete; the app rebuilds it):
   - Windows: `%APPDATA%\Sheet Search\`
@@ -133,9 +133,9 @@ When the app first reads the files, macOS may ask whether **Sheet Search** can a
 - Password-protected Excel files can't be read; save them without a password if they need to be searchable.
 - Files on network drives work. If changes made by other people on the network don't show up, close and reopen the app; it checks every file on start.
 
-## Checksums (SHA-256, version 0.1.0)
+## Checksums (SHA-256, version 0.2.0)
 
 ```
-feb1f42143219ea0eac3329e1dff7c8e16d93cff690fd8006841778254ec02c9  Sheet-Search-Setup-Windows.exe
-becf9a7274d6146cf2403bac337f1aad77c32acd75c651c77c867f31677ef69a  Sheet-Search-Mac.dmg
+c3ab4e41f9ef4586a7ab3a1e5d4eb73a185ac96db336ff663af8e336e240445c  Sheet-Search-Setup-Windows.exe
+cfe56293b4784c00a529432c10b1df21c2eda8640ec42144e64f9b459c98822f  Sheet-Search-Mac.dmg
 ```

@@ -4,7 +4,7 @@ Offline search across large collections of Excel/CSV files, with an Arabic inter
 
 ## Download
 
-Sign in to GitHub on the device first: this repository is private, so the links only work for accounts with access.
+Click the file for your system and the download starts. No account or sign-in is needed.
 
 | System | Download |
 |---|---|
